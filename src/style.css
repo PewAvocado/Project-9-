@@ -1,0 +1,7 @@
+.humidity-low {
+  background-color: rgb(224, 143, 20);
+}
+
+.humidity-high {
+  background-color: rgb(61, 76, 212);
+}

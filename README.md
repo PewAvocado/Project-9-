@@ -1,27 +1,10 @@
-# webpack-starter
-My main template for projects
+WEATHER APP
 
-This is going to be my main template so I can start any project faster.
+This a project to create a basic weather app, using apis mostly.
 
-How to use?
-1. Start with : npm install
-That will install the needed plugins and make sure everything can run proeprly.
+04/04/2026
+I have already created the very basic model, added the api and made sure it is scalable code, meaning you can ask
+for any other data about the weateher and jsut add it to the array and the system will find it.
 
-2. Use : npm start
-This will start the live server so you can see every change you start making.
-
-3. Crear the new branch gh-ages, using git branch gh-pages
-
-4. Now we will make sure eveything is added to github (while in branch main),using git add, git commit and git push
-
-5. Finally, time to use the scripts , in this order that has been set already by myself.
-
-npm run deploy1
-npm run build
-npm run deploy2
-npm run deploy3
-git checkout main
-
-You can check what each script does in the package.json if wanted.
-
-That would be it for adding changes to your repositories.
+Also , for now I have made very basic css stuff, since I was more focused on the syntax and make sure I am using
+the proper modules, making sure everything isnt just added to one file and also adding webpack.
